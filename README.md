@@ -9,8 +9,6 @@ Sono un Junior Full Stack Web Developer con un forte interesse per il backend, l
 ## 🧑‍💻 Su di me
 
 * 🎯 Cerco opportunità come **Junior Full Stack Web Developer**, con particolare interesse per ruoli orientati al backend.
-  
-* 🌐 Portfolio: [www.giogambelli.it](https://www.giogambelli.it)
 
 ---
 
